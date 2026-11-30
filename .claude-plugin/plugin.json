@@ -1,0 +1,31 @@
+{
+  "name": "ghost-writer",
+  "displayName": "Ghost Writer for Claude",
+  "description": "Collaborative ghost writer for books and long-form writing: onboarding, writing cycle, hostile critique, integration.",
+  "version": "1.9.0",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Simone Razzano",
+    "email": "simone.razzano@gmail.com",
+    "url": "https://github.com/simonediroma"
+  },
+  "homepage": "https://www.claudeghostwriter.com",
+  "repository": "https://github.com/simonediroma/claude-ghost-writer",
+  "documentationUrl": "https://github.com/simonediroma/claude-ghost-writer#readme",
+  "supportUrl": "https://github.com/simonediroma/claude-ghost-writer/issues",
+  "privacyPolicyUrl": "https://github.com/simonediroma/claude-ghost-writer/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/simonediroma/claude-ghost-writer/blob/main/TERMS.md",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "ghost-writer",
+    "book",
+    "essay",
+    "fiction",
+    "long-form",
+    "creative-writing",
+    "childrens-book",
+    "fable",
+    "biography"
+  ]
+}
